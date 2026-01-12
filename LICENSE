@@ -1,0 +1,45 @@
+espOS License v1.0
+
+Copyright (c) 2026
+Autor do Projeto espOS
+
+Esta licença rege o uso do sistema espOS, seu código-fonte,
+documentação, linguagem de programação (.os) e componentes associados.
+
+1. DEFINIÇÃO
+"espOS" refere-se ao sistema operacional educacional/conceitual,
+incluindo kernel, firmware, linguagem .os, ferramentas e documentação.
+
+2. PERMISSÕES
+É permitido a qualquer pessoa:
+a) Usar o espOS para fins educacionais, pessoais e experimentais;
+b) Estudar o funcionamento do código-fonte;
+c) Modificar o código para aprendizado ou uso próprio;
+d) Distribuir versões modificadas, desde que respeitem esta licença.
+
+3. CONDIÇÕES
+a) Esta licença deve ser incluída em qualquer cópia ou redistribuição;
+b) O nome "espOS" não pode ser removido do projeto original;
+c) Projetos derivados devem indicar claramente que são baseados no espOS;
+d) A linguagem ".os" não pode ser renomeada sem referência ao espOS.
+
+4. RESTRIÇÕES
+a) O espOS não pode ser usado para fins ilegais;
+b) Não é permitido declarar o espOS como produto oficial ou comercial
+   sem autorização do autor;
+c) Não é permitido afirmar autoria total sobre o espOS original.
+
+5. ISENÇÃO DE GARANTIA
+O espOS é fornecido "NO ESTADO EM QUE SE ENCONTRA".
+Não há garantias de funcionamento, estabilidade ou segurança.
+O autor não se responsabiliza por danos, perdas de dados ou falhas.
+
+6. RESPONSABILIDADE
+O uso do espOS é de inteira responsabilidade do usuário.
+O autor não será responsável por qualquer dano direto ou indireto.
+
+7. ACEITAÇÃO
+Ao usar, modificar ou distribuir o espOS, você concorda automaticamente
+com todos os termos desta licença.
+
+espOS — sistema operacional educacional e experimental.
